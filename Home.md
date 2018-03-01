@@ -29,5 +29,5 @@
 
 
 ### Архитектура приложения
-### ### ![](https://github.com/Vivitoria/1/blob/master/arch.png)
+ ![](https://github.com/Vivitoria/1/blob/master/Untitled%20Diagram-2.png)
 
